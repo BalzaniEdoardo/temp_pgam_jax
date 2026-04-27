@@ -8,7 +8,7 @@ from nemos.observation_models import Observations, PoissonObservations
 from numpy.typing import ArrayLike
 
 from ._identifiable_features import compute_features_identifiable
-from .gcv_compute import gcv_compute_factory
+from ._pql_gcv import gcv_compute_factory
 from .iterative_optim import pql_outer_iteration
 from .penalty_utils import compute_energy_penalty_tensor, tree_compute_sqrt_penalty
 
